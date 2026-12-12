@@ -3,9 +3,9 @@
 
 enum AppVersion {
   static let major = 0
-  static let minor = 11
+  static let minor = 12
   static let patch = 0
-  static let marketingVersion = "0.11.0"
-  static let bundleVersion = "0.11.0"
-  static let displayVersion = "0.11.0"
+  static let marketingVersion = "0.12.0"
+  static let bundleVersion = "0.12.0"
+  static let displayVersion = "0.12.0"
 }
