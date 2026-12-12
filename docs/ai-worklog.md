@@ -3451,3 +3451,9 @@ Actions budget is exhausted or bypass branch protection.
 Request (redacted to project scope) “Make sure everything is properly tested, merged and archived across both Macs.”
 
 Reviewed the dependency and lockfile changes and applied the required PR minor version increment to 0.11.0. The version check, privacy scan, lint, unit tests, build, demo typecheck and build, and accessibility checks passed locally. Native packaging and smoke tests run in GitHub Actions before merge. No real session data was used.
+
+## 2026-12-12 — Dependency review #47
+
+Request (redacted to project scope) “Make sure everything is properly tested, merged and archived across both Macs.”
+
+Reviewed the dependency and lockfile changes and applied the required PR minor version increment to 0.12.0. The version check, privacy scan, lint, unit tests, build, demo typecheck and build, and accessibility checks passed locally. Native packaging and smoke tests run in GitHub Actions before merge. No real session data was used.
